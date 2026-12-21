@@ -1,18 +1,22 @@
-1
+# 1 . PRODUCT INFORMATION MANAGEMENT (PIM)
+******************************************
+<img width="800" height="839" alt="image" src="https://github.com/user-attachments/assets/53af7429-406a-4b45-92ff-66a55e0ffe90" />
+
+# 2 . Why Product information Management imp in SCM
+*******************************************************
 <img width="800" height="800" alt="WhatsApp Image 2026-10-21 at 8 13 48 PM" src="https://github.com/user-attachments/assets/b81b4cdd-981f-4123-853d-b624948c5e1a" />
 
-2
-<img width="800" height="1200" alt="image" src="https://github.com/user-attachments/assets/0ccf42b9-a8be-47d7-99c8-93734a5bd7b7" />
-
-3
+# 3 . Types OF UMO ( unit of measures )
+********************************************
 <img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/f27b5079-eb79-4a7f-b4eb-debb34309cae" />
 
-4
+# 4. Item creation in PIM
+******************************
 <img width="800" height="875" alt="image" src="https://github.com/user-attachments/assets/e7833f5b-ed60-47a5-b8fc-03157a70c19f" />
 
 5
-<img width="800" height="839" alt="image" src="https://github.com/user-attachments/assets/53af7429-406a-4b45-92ff-66a55e0ffe90" />
 
+<img width="800" height="1200" alt="image" src="https://github.com/user-attachments/assets/0ccf42b9-a8be-47d7-99c8-93734a5bd7b7" />
 
 
 
