@@ -1,4 +1,4 @@
-## 1. INVENTORY MANAGEMENT
+# 1. INVENTORY MANAGEMENT
    ****************************
 <img width="1031" height="1536" alt="image" src="https://github.com/user-attachments/assets/d2cdd22b-823d-4e34-bfb3-0363a70000f4" />
 
