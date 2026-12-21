@@ -1,9 +1,17 @@
+## 1. INVENTORY MANAGEMENT
+   ****************************
 <img width="1031" height="1536" alt="image" src="https://github.com/user-attachments/assets/d2cdd22b-823d-4e34-bfb3-0363a70000f4" />
 
+# 2.PRODUCUT INFORMATION MANAGEMET (PIM)
+****************************************
 <img width="800" height="839" alt="image" src="https://github.com/user-attachments/assets/151b7d7f-0c0a-44db-9264-63e8ec197d93" />
 
+# 3.INVENTORY MANAGEMENT COMPLETE -STEPS
+*****************************************
 <img width="1280" height="853" alt="image" src="https://github.com/user-attachments/assets/dbe8067c-5e57-49d0-91e7-1f043bec695f" />
 
+# 4. INTER ORGANAIZATION BETWEEN DIFFRENT LEGAL ENTIFTIES
+***********************************************************
 <img width="1280" height="853" alt="image" src="https://github.com/user-attachments/assets/56d98419-ec96-4c26-952c-40bb3e4e25a0" />
 <img width="800" height="999" alt="image" src="https://github.com/user-attachments/assets/19d9af2c-13c7-4d33-90d0-88b335f04fc9" />
 
@@ -11,6 +19,8 @@
 <img width="800" height="1200" alt="WhatsApp Image 2026-10-17 at 3 10 43 PM" src="https://github.com/user-attachments/assets/62cd129d-939d-4778-848c-519922ea28e5" />
 
 <img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/c75f36b7-99c7-4861-927d-8579fe817959" />
+
+<img width="800" height="875" alt="image" src="https://github.com/user-attachments/assets/f479ce49-0caf-4380-8f72-6718bd15fc00" />
 
 
 <img width="800" height="1200" alt="WhatsApp Image 2026-10-24 at 7 09 13 AM" src="https://github.com/user-attachments/assets/df5b2f85-9863-4312-9fc8-2cceda757bf9" />
