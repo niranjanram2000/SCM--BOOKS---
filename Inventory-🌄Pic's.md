@@ -34,16 +34,30 @@
 ********************
 <img width="800" height="1200" alt="WhatsApp Image 2026-10-24 at 7 09 13 AM" src="https://github.com/user-attachments/assets/df5b2f85-9863-4312-9fc8-2cceda757bf9" />
 
+# 10. ITEM MANAGEMENT (PIM)
+****************************
 <img width="800" height="1200" alt="image" src="https://github.com/user-attachments/assets/47b997a4-6476-46a0-af87-b42d982ec507" />
 
+# 11 . INVENTORY TRANSATION 
+*******************************
 <img width="800" height="1200" alt="image" src="https://github.com/user-attachments/assets/d93f5969-f985-4536-9641-7526cac13000" />
 
+# 12 . MIN-MAX PLANING
+**************************
 <img width="800" height="1200" alt="WhatsApp Image 2026-10-17 at 3 06 54 PM" src="https://github.com/user-attachments/assets/7397e312-0215-4993-83aa-090cf59e645d" />
 
+# 13. CYCLE -COUNT
+*********************
 <img width="1280" height="1006" alt="WhatsApp Image 2026-10-23 at 3 18 41 PM" src="https://github.com/user-attachments/assets/62efa6f1-b6b4-49c5-bb1e-f271a7231276" />
 
+# 14. INVENTORY CONTROL METHODS
+**********************************
 <img width="800" height="1200" alt="image" src="https://github.com/user-attachments/assets/8e300073-c2e7-477b-a9a2-b50290d05764" />
 
+# 15 . SERIAL CONTROL
+***************************
 <img width="800" height="629" alt="image" src="https://github.com/user-attachments/assets/08478063-f13f-4048-bb06-2f90ba6aa2f7" />
 
+# 16 . INVENTORY TRANSACTION
+******************************
 <img width="800" height="1200" alt="image" src="https://github.com/user-attachments/assets/3273bb34-34a6-412c-94dc-b790de57a806" />
