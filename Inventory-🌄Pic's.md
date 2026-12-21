@@ -10,7 +10,7 @@
 *****************************************
 <img width="1280" height="853" alt="image" src="https://github.com/user-attachments/assets/dbe8067c-5e57-49d0-91e7-1f043bec695f" />
 
-# 4. INTER ORGANAIZATION BETWEEN DIFFRENT LEGAL ENTIFTIES
+# 4. INTER ORGANAIZATION BETWEEN DIFFRENT LEGAL ENTITIES
 ***********************************************************
 <img width="1280" height="853" alt="image" src="https://github.com/user-attachments/assets/56d98419-ec96-4c26-952c-40bb3e4e25a0" />
 
