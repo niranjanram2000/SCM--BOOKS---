@@ -13,3 +13,19 @@
 # 4. Global Order Promissing (GOP)
 *****************************************
 <img width="800" height="731" alt="image" src="https://github.com/user-attachments/assets/d6317972-237d-492c-ab24-03af569799f7" />
+
+<img width="1199" height="1312" alt="image" src="https://github.com/user-attachments/assets/8c14c5b9-030d-4e9f-9c17-a29c4f2ab8ea" />
+
+<img width="1280" height="1169" alt="image" src="https://github.com/user-attachments/assets/c9f7c24d-51ab-42f3-a7c5-7123d5de65f6" />
+
+<img width="1280" height="1169" alt="image" src="https://github.com/user-attachments/assets/e3836a28-edfb-4172-b75f-07172e757dca" />
+
+<img width="1280" height="1169" alt="image" src="https://github.com/user-attachments/assets/44cbfdeb-9d15-4c2b-b979-62e44fe8beb2" />
+
+<img width="1280" height="1169" alt="image" src="https://github.com/user-attachments/assets/ee092de7-4881-4c4d-920d-3ff855720766" />
+
+<img width="1280" height="1169" alt="image" src="https://github.com/user-attachments/assets/6e43a56b-bf6c-4b3a-ae86-864a76f7dc92" />
+
+<img width="1280" height="1169" alt="image" src="https://github.com/user-attachments/assets/4a511f3e-f2d8-4a27-933b-540ccc7b7d5a" />
+
+<img width="1280" height="1169" alt="image" src="https://github.com/user-attachments/assets/f681b1e9-8f9e-45de-85df-d06bd2cbdffa" />
