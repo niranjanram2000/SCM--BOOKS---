@@ -61,3 +61,8 @@
 # 16 . INVENTORY TRANSACTION
 ******************************
 <img width="800" height="1200" alt="image" src="https://github.com/user-attachments/assets/3273bb34-34a6-412c-94dc-b790de57a806" />
+
+# 17. Business Units
+************************
+<img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/353bbebe-bc80-4017-993a-deec8d2d27e6" />
+
