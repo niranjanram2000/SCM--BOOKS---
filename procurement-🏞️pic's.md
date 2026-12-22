@@ -1,11 +1,17 @@
-<img width="1280" height="853" alt="image" src="https://github.com/user-attachments/assets/9171f6e0-171f-440f-85d8-f7a62b532ac7" />
-
-
-<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/99a49361-f4a5-432d-8888-cf338208d2be" />
-
-
+# 1. Procure-to-Pay cycle ( P2P )
+************************************
 <img width="800" height="1200" alt="image" src="https://github.com/user-attachments/assets/f19d247a-c460-4261-89f4-f612e3d9b32c" />
 
+# 2. Procurement complete set-up and Flow
+********************************************
+<img width="1280" height="853" alt="image" src="https://github.com/user-attachments/assets/9171f6e0-171f-440f-85d8-f7a62b532ac7" />
+
+# 3. Purchase Requisition
+***************************
+<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/99a49361-f4a5-432d-8888-cf338208d2be" />
+
+# 4 . Types of Purchase Orders
+*********************************
 <img width="1280" height="1169" alt="WhatsApp Image 2026-10-21 at 4 39 20 PM" src="https://github.com/user-attachments/assets/7407a386-b1f6-41b2-a68e-805f9b0212d6" />
 
 <img width="800" height="960" alt="WhatsApp Image 2026-10-18 at 10 45 42 AM" src="https://github.com/user-attachments/assets/15f416b3-aeaf-4986-af32-c49a304ebcec" />
@@ -21,5 +27,7 @@
 <img width="1280" height="853" alt="image" src="https://github.com/user-attachments/assets/1a186069-2425-41bc-9beb-81355e6be631" />
 
 <img width="1280" height="662" alt="image" src="https://github.com/user-attachments/assets/f128e793-8e66-4772-9424-66a226553546" />
+
+<img width="800" height="629" alt="image" src="https://github.com/user-attachments/assets/b8e0644e-2168-4c1f-a7cd-2ef0011a59f1" />
 
 
