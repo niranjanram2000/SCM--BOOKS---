@@ -66,3 +66,7 @@
 ************************
 <img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/353bbebe-bc80-4017-993a-deec8d2d27e6" />
 
+# 18 . Inventory Stock Movement
+***********************************
+<img width="800" height="1200" alt="image" src="https://github.com/user-attachments/assets/c6b8fc7d-b7f5-4ec6-93d2-0c97092ddb73" />
+
