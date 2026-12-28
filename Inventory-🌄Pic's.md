@@ -73,3 +73,7 @@
 # 19 .Physical count
 **************************
 <img width="800" height="1200" alt="image" src="https://github.com/user-attachments/assets/0bb51dcf-6392-4c8a-828c-41263183ae2b" />
+
+# 20 . Sub Inventory Transfor
+**********************************
+<img width="800" height="533" alt="image" src="https://github.com/user-attachments/assets/d82f4d49-099f-40cc-bf2a-8988fdb46d80" />
