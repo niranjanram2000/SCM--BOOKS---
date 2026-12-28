@@ -70,3 +70,6 @@
 ***********************************
 <img width="800" height="1200" alt="image" src="https://github.com/user-attachments/assets/c6b8fc7d-b7f5-4ec6-93d2-0c97092ddb73" />
 
+# 19 .Physical count
+**************************
+<img width="800" height="1200" alt="image" src="https://github.com/user-attachments/assets/0bb51dcf-6392-4c8a-828c-41263183ae2b" />
