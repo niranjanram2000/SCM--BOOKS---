@@ -30,6 +30,16 @@
 *******************
 <img width="1280" height="853" alt="image" src="https://github.com/user-attachments/assets/88b9908d-a421-46e1-a545-70cd0815ca1e" />
 
+<img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/9cce78fd-118e-4928-b3ba-6a372e46e5b8" />
+
+# BPA-Blanket Purchase Agreement
+***************************************
+<img width="800" height="629" alt="image" src="https://github.com/user-attachments/assets/b8e0644e-2168-4c1f-a7cd-2ef0011a59f1" />
+
+# CPA-Contact Purchase Agreement
+***************************************
+<img width="800" height="629" alt="image" src="https://github.com/user-attachments/assets/857724f8-a462-4842-b86b-a6d353d5e256" />
+
 # 9.  what if PO Cancel ?
 ***************************
 <img width="1280" height="660" alt="image" src="https://github.com/user-attachments/assets/39a7a148-30b5-47a1-8d41-ca54bae5bf72" />
@@ -38,18 +48,14 @@
 ************************************
 <img width="1280" height="853" alt="image" src="https://github.com/user-attachments/assets/1a186069-2425-41bc-9beb-81355e6be631" />
 
-
-
-<img width="800" height="629" alt="image" src="https://github.com/user-attachments/assets/b8e0644e-2168-4c1f-a7cd-2ef0011a59f1" />
-
-<img width="800" height="629" alt="image" src="https://github.com/user-attachments/assets/857724f8-a462-4842-b86b-a6d353d5e256" />
-
+# 11 . 2-Way, 3-way, and 4-way Matching
+*****************************************
 <img width="800" height="629" alt="image" src="https://github.com/user-attachments/assets/ac16f905-04f0-47d5-8322-98f81c04290f" />
 
-<img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/9cce78fd-118e-4928-b3ba-6a372e46e5b8" />
-
+# 12 . P2P -Cycle and Data Flow
+**********************************
 <img width="800" height="631" alt="image" src="https://github.com/user-attachments/assets/9d06e72b-58c4-4c80-97ab-d95375164647" />
 
-<img width="800" height="629" alt="image" src="https://github.com/user-attachments/assets/bafba3d0-c76d-4c7c-a8ea-018eb979d807" />
+
 
 <img width="1280" height="1006" alt="image" src="https://github.com/user-attachments/assets/3741fc99-2e25-4f61-884d-5c8cd98a67ae" />
