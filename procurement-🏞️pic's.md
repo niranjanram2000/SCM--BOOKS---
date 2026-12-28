@@ -22,18 +22,23 @@
 ********************************************
 <img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/f903dd1f-eaca-4c7a-8f36-04ad9fc49fd6" />
 
-
-
-
+# 7. BPA v/s CPA
+*************************
 <img width="800" height="960" alt="WhatsApp Image 2026-10-17 at 3 10 22 PM" src="https://github.com/user-attachments/assets/3068faef-a539-4c7f-9178-5e640fc34d1a" />
 
-<img width="1280" height="660" alt="image" src="https://github.com/user-attachments/assets/39a7a148-30b5-47a1-8d41-ca54bae5bf72" />
-
+# 8. BPA and CPA
+*******************
 <img width="1280" height="853" alt="image" src="https://github.com/user-attachments/assets/88b9908d-a421-46e1-a545-70cd0815ca1e" />
 
+# 9.  what if PO Cancel ?
+***************************
+<img width="1280" height="660" alt="image" src="https://github.com/user-attachments/assets/39a7a148-30b5-47a1-8d41-ca54bae5bf72" />
+
+# 10 . Touchless Buying v/s SSP
+************************************
 <img width="1280" height="853" alt="image" src="https://github.com/user-attachments/assets/1a186069-2425-41bc-9beb-81355e6be631" />
 
-<img width="1280" height="662" alt="image" src="https://github.com/user-attachments/assets/f128e793-8e66-4772-9424-66a226553546" />
+
 
 <img width="800" height="629" alt="image" src="https://github.com/user-attachments/assets/b8e0644e-2168-4c1f-a7cd-2ef0011a59f1" />
 
