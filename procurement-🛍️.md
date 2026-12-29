@@ -59,3 +59,6 @@
 # 13 . Procurement Catalog
 ******************************
 <img width="1280" height="1006" alt="image" src="https://github.com/user-attachments/assets/3741fc99-2e25-4f61-884d-5c8cd98a67ae" />
+
+<img width="1228" height="1536" alt="image" src="https://github.com/user-attachments/assets/744ba687-8af6-4b51-8e08-7d1fb32cc877" />
+
