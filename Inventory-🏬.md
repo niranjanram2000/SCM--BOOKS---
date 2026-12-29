@@ -89,3 +89,5 @@
 # 24. Miscellaneous Receipt & Issue
 **************************************
 <img width="800" height="960" alt="image" src="https://github.com/user-attachments/assets/77775585-523f-46c3-b3f6-809f26bfa99c" />
+
+<img width="1280" height="853" alt="image" src="https://github.com/user-attachments/assets/2a741cd8-7173-4276-a0cb-9a2872d0bacc" />
