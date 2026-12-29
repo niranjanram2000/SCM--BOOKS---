@@ -7,6 +7,8 @@
 
 # Inventory-🌄Pic's
 ***************************
+1. INVENTORY MANAGEMENT
+2. 
 
 # Invoice-📄
 **************
