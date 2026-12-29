@@ -2,9 +2,7 @@
    ****************************
 <img width="1031" height="1536" alt="image" src="https://github.com/user-attachments/assets/d2cdd22b-823d-4e34-bfb3-0363a70000f4" />
 
-# 2.PRODUCUT INFORMATION MANAGEMET (PIM)
-****************************************
-<img width="800" height="839" alt="image" src="https://github.com/user-attachments/assets/151b7d7f-0c0a-44db-9264-63e8ec197d93" />
+
 
 # 3.INVENTORY MANAGEMENT COMPLETE -STEPS
 *****************************************
