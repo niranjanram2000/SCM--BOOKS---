@@ -79,3 +79,7 @@
 # 21 .IN-ORG v/s SUB-INV v/s LOCT
 *************************************
 <img width="800" height="960" alt="image" src="https://github.com/user-attachments/assets/b5a3b87c-aff8-408e-be8e-e6ceb04a0b89" />
+
+# 22 .Inventory set-ups
+*************************
+<img width="1280" height="853" alt="image" src="https://github.com/user-attachments/assets/4839e26f-4075-4360-abb2-9d1b7eb77b29" />
