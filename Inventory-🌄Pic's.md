@@ -75,3 +75,7 @@
 # 20 . Sub Inventory Transfor
 **********************************
 <img width="800" height="533" alt="image" src="https://github.com/user-attachments/assets/d82f4d49-099f-40cc-bf2a-8988fdb46d80" />
+
+# 21 .IN-ORG v/s SUB-INV v/s LOCT
+*************************************
+<img width="800" height="960" alt="image" src="https://github.com/user-attachments/assets/b5a3b87c-aff8-408e-be8e-e6ceb04a0b89" />
