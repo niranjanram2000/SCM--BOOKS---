@@ -2,8 +2,6 @@
    ****************************
 <img width="1031" height="1536" alt="image" src="https://github.com/user-attachments/assets/d2cdd22b-823d-4e34-bfb3-0363a70000f4" />
 
-
-
 # 3.INVENTORY MANAGEMENT COMPLETE -STEPS
 *****************************************
 <img width="1280" height="853" alt="image" src="https://github.com/user-attachments/assets/dbe8067c-5e57-49d0-91e7-1f043bec695f" />
@@ -87,3 +85,7 @@
 # 23 .Reorder Points
 ***********************
 <img width="1280" height="1006" alt="image" src="https://github.com/user-attachments/assets/11a9f78e-963c-4bc1-abd2-1db986aedd09" />
+
+# 24. Miscellaneous Receipt & Issue
+**************************************
+<img width="800" height="960" alt="image" src="https://github.com/user-attachments/assets/77775585-523f-46c3-b3f6-809f26bfa99c" />
