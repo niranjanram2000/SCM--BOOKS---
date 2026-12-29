@@ -28,8 +28,7 @@
 
 
 
-12
-<img width="1280" height="1006" alt="image" src="https://github.com/user-attachments/assets/11a9f78e-963c-4bc1-abd2-1db986aedd09" />
+
 
 13
 <img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/37e4db55-2ae2-47d4-a333-d301466c3a71" />
