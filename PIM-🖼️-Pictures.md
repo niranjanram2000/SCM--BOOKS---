@@ -20,15 +20,13 @@
 
 # 6 . Transaction Account Definetion
 ***************************************
-
 <img width="800" height="1200" alt="image" src="https://github.com/user-attachments/assets/0ccf42b9-a8be-47d7-99c8-93734a5bd7b7" />
 
 
 
 
 
-11
-<img width="1280" height="853" alt="image" src="https://github.com/user-attachments/assets/4839e26f-4075-4360-abb2-9d1b7eb77b29" />
+
 
 12
 <img width="1280" height="1006" alt="image" src="https://github.com/user-attachments/assets/11a9f78e-963c-4bc1-abd2-1db986aedd09" />
