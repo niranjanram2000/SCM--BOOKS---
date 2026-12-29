@@ -10,7 +10,7 @@
 ***********************************************************
 <img width="1280" height="853" alt="image" src="https://github.com/user-attachments/assets/56d98419-ec96-4c26-952c-40bb3e4e25a0" />
 
-# 5.INTRA-ORG TRANSFOR V/S  INTER-ORG TRANSFOR
+## 5.INTRA-ORG TRANSFOR V/S  INTER-ORG TRANSFOR
 *************************************************
 <img width="800" height="999" alt="image" src="https://github.com/user-attachments/assets/19d9af2c-13c7-4d33-90d0-88b335f04fc9" />
 
