@@ -9,3 +9,5 @@
 # 3. What is Invoice Matching ??
 ***************************************
 <img width="800" height="1066" alt="image" src="https://github.com/user-attachments/assets/82ae9ae8-2b42-4bac-a7bf-39b069c7511b" />
+
+<img width="1254" height="1254" alt="image" src="https://github.com/user-attachments/assets/ccd27734-d26c-4aaa-aca7-e96fe9d30c52" />
