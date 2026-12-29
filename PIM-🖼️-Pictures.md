@@ -14,23 +14,20 @@
 ******************************
 <img width="800" height="875" alt="image" src="https://github.com/user-attachments/assets/e7833f5b-ed60-47a5-b8fc-03157a70c19f" />
 
-5
+# 5 . Transaction Account Definetion
+***************************************
 
 <img width="800" height="1200" alt="image" src="https://github.com/user-attachments/assets/0ccf42b9-a8be-47d7-99c8-93734a5bd7b7" />
 
-
-
-
-
-
-7
+# 6 PIM (Product Information Management )
+*********************************************
 <img width="800" height="1200" alt="image" src="https://github.com/user-attachments/assets/a036736a-80a3-4273-9747-64124600ad90" />
 
 
 
 
-9
-<img width="800" height="1066" alt="image" src="https://github.com/user-attachments/assets/82ae9ae8-2b42-4bac-a7bf-39b069c7511b" />
+
+
 
 10
 <img width="800" height="960" alt="image" src="https://github.com/user-attachments/assets/b5a3b87c-aff8-408e-be8e-e6ceb04a0b89" />
